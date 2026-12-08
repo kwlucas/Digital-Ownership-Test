@@ -45,8 +45,8 @@ function displayQuestion(questionObj) {
     let { question = '', image = '', citation = '', questionText = '', answers = [], correctAnswers = [], infoText = '' } = questionObj;
     contentHeaderEl.textContent = question;
     bodyImgEl.src = image;
-    bodyImgCiteEl.textContent = citation;
-    bodyTextEl.textContent = 'Source: ';
+    // bodyImgCiteEl.textContent = citation;
+    bodyTextEl.textContent = `Source: ${citation}`;
     footerTextEl.textContent = questionText;
 
     footerButtonsEl.innerHTML = '';
@@ -115,8 +115,8 @@ var questionList = [
         question: 'Question 1',
         image: './assets/bnnCropped.png',
         citation: 'Barnes and Noble',
-        questionText: 'Question text',
-        answers: ['True', 'False'],
+        questionText: 'Based only on this purchase page would you think that you own the product being bought?',
+        answers: ['Yes', 'No'],
         correctAnswers: [1],
         infoText: 'This digital ebook is advertised directly next to options of physical purchase which you do actually home. That combined with the "Buy Now" button makes it seem as if you own it.'
     },
@@ -124,8 +124,8 @@ var questionList = [
         question: 'Question 2',
         image: './assets/adobePurcahseCrop.jpg',
         citation: 'Adobe',
-        questionText: 'Question text',
-        answers: ['True', 'False'],
+        questionText: 'Based only on this purchase page would you think that you own the product being bought?',
+        answers: ['Yes', 'No'],
         correctAnswers: [1],
         infoText: 'These items are actually subscription services. There is absolutely no intention of longterm ownership, yet they use the this "Buy Now" on all of them.'
     },
@@ -133,9 +133,9 @@ var questionList = [
         question: 'Question 3',
         image: './assets/steamPurchaseCrop.png',
         citation: 'Steam',
-        questionText: 'Question text',
-        answers: ['True', 'False'],
-        correctAnswers: [0],
+        questionText: 'Based only on this purchase page would you think that you own the products being bought?',
+        answers: ['Yes', 'No'],
+        correctAnswers: [1],
         infoText: 'This is a great example of a purchase with transparency. They provide a disclaimer, notifying the consumer that they only licesnse products bought from them.'
     },
 
