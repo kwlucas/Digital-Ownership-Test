@@ -1,13 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Ownership Quiz</title>
+    <title>Ownership Quiz</title>
+    <!-- Slate is my WIP CSS "framework" -->
+    <link rel="stylesheet" href="https://kwlucas.github.io/Slate/css/core.css" />
     <link rel="stylesheet" type="text/css" href="./assets/style.css" />
     <script src="./assets/script.js"></script>
 </head>
+
 <body>
-    
+    <header class="slate-section theme-night">
+        <div></div>
+        <div class="center-text spread-5/6">
+            <h2>Digital Ownership</h2>
+        </div>
+        <div></div>
+    </header>
+    <section>
+        <div></div>
+        <div class="card theme-night" id="content-card">
+            <div class="header center-text" id="content-head">
+                <h5>Header</h5>
+            </div>
+            <div class="body" id="content-body">
+                <img>
+                <p>From: <i id="image-citation"></i></p>
+            </div>
+            <div class="footer" id="content-foot">
+                <div class="center-text nudge-up-2 nudge-down-2">Question text goes here?</div>
+                <div class="button-strip slate-section">
+                    <button class="spread-auto">Button 1</button>
+                    <button class="spread-auto">Button 2</button>
+                </div>
+            </div>
+        </div>
+    </section>
 </body>
+
 </html>
