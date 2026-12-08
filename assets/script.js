@@ -113,21 +113,30 @@ window.addEventListener('load', function () {
 var questionList = [
     {
         question: 'Question 1',
-        image: './assets/images/image1.jpg',
-        citation: 'Store',
-        questionText: 'Question text',
-        answers: ['True', 'False'],
-        correctAnswers: [0],
-        infoText: 'This text is explanation of the answer before moving on to next question'
-    },
-    {
-        question: 'Question 2',
-        image: './assets/images/image1.jpg',
-        citation: 'Store',
+        image: './assets/bnnCropped.png',
+        citation: 'Barnes and Noble',
         questionText: 'Question text',
         answers: ['True', 'False'],
         correctAnswers: [1],
-        infoText: 'This text is explanation of the answer before moving on to next question'
+        infoText: 'This digital ebook is advertised directly next to options of physical purchase which you do actually home. That combined with the "Buy Now" button makes it seem as if you own it.'
+    },
+    {
+        question: 'Question 2',
+        image: './assets/adobePurcahseCrop.jpg',
+        citation: 'Adobe',
+        questionText: 'Question text',
+        answers: ['True', 'False'],
+        correctAnswers: [1],
+        infoText: 'These items are actually subscription services. There is absolutely no intention of longterm ownership, yet they use the this "Buy Now" on all of them.'
+    },
+    {
+        question: 'Question 3',
+        image: './assets/steamPurchaseCrop.png',
+        citation: 'Steam',
+        questionText: 'Question text',
+        answers: ['True', 'False'],
+        correctAnswers: [0],
+        infoText: 'This is a great example of a purchase with transparency. They provide a disclaimer, notifying the consumer that they only licesnse products bought from them.'
     },
 
 
