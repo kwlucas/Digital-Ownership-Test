@@ -117,8 +117,8 @@ var questionList = [
         citation: 'Barnes and Noble',
         questionText: 'Based only on this purchase page would you think that you own the product being bought?',
         answers: ['Yes', 'No'],
-        correctAnswers: [1],
-        infoText: 'This digital ebook is advertised directly next to options of physical purchase which you do actually home. That combined with the "Buy Now" button makes it seem as if you own it.'
+        correctAnswers: [0],
+        infoText: 'This digital ebook is advertised directly next to options of physical purchase which you do actually own. That combined with the "Buy Now" button makes it seem as if you would own it. However, if you note the text at the bottom your purchase is only accessible from devices and platfoms supported by Barnes and Nobel, they could remove the items or if their services for whatever reason was shut down, you would not have access to your purchase anymore. Thus, it does not constitute ownership.'
     },
     {
         question: 'Question 2',
@@ -126,8 +126,8 @@ var questionList = [
         citation: 'Adobe',
         questionText: 'Based only on this purchase page would you think that you own the product being bought?',
         answers: ['Yes', 'No'],
-        correctAnswers: [1],
-        infoText: 'These items are actually subscription services. There is absolutely no intention of longterm ownership, yet they use the this "Buy Now" on all of them.'
+        correctAnswers: [0],
+        infoText: 'For starters, these products are actually a subscription services and payment plan, clicking the buy button would bring you to a page to sign up for a annual or monthly subscription for continued access to the product. Clearly that is not ownership nor is there absolutely any intention of ownership, yet they have chosen use the this "Buy Now" terminology on all these programs.'
     },
     {
         question: 'Question 3',
@@ -136,7 +136,7 @@ var questionList = [
         questionText: 'Based only on this purchase page would you think that you own the products being bought?',
         answers: ['Yes', 'No'],
         correctAnswers: [1],
-        infoText: 'This is a great example of a purchase with transparency. They provide a disclaimer, notifying the consumer that they only licesnse products bought from them.'
+        infoText: 'This is a great example of a purchase with clear transparency with the consumer. A disclaimer is provided beneath the purchase button, notifying the consumer that they only licesnse products bought from them. There is an argument that could be made that the average consumer may not be aware of exactly what licensing means, but this is a big step in the right direction.'
     },
 
 
