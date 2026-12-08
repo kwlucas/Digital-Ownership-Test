@@ -1,28 +1,134 @@
 let contentHeaderEl;
 let contentBodyEl;
+let bodyImgEl;
+let bodyTextEl;
+let bodyImgCiteEl;
 let contenFooterEl;
+let footerTextEl;
+let footerButtonsEl;
 
 let questionNum = 0;
 let questionQueue = [];
+let score = 0;
+
+function setUpHomeScreen() {
+    contentHeaderEl.textContent = 'Digital Ownership Info Quiz';
+    bodyImgEl.classList.add('hidden');
+    bodyImgCiteEl.classList.add('hidden');
+    bodyTextEl.textContent = "This is an infomrative quiz about digital web products and the implications used in their display.";
+    footerTextEl.textContent = "Press the button below to begin.";
+    footerButtonsEl.innerHTML = '';
+    const startButton = document.createElement('button');
+    startButton.classList.add('startBtn');
+    startButton.classList.add('info');
+    startButton.textContent = 'Start Quiz';
+    footerButtonsEl.appendChild(startButton);
+    startButton.addEventListener('click', startQuiz);
+
+}
+
+function startQuiz(event) {
+    const startButton = event.target;
+    questionQueue = [...questionList]; // Possible randomization of list later
+    questionNum = 1;
+    contentHeaderEl.textContent = '';
+    bodyImgEl.classList.remove('hidden');
+    bodyImgCiteEl.classList.remove('hidden');
+    bodyTextEl.textContent = '';
+    footerTextEl.textContent = '';
+    startButton.removeEventListener('click', startQuiz);
+    startButton.remove();
+    displayQuestion(questionQueue.shift());
+}
+
+function displayQuestion(questionObj) {
+    let { question = '', image = '', citation = '', questionText = '', answers = [], correctAnswers = [], infoText = '' } = questionObj;
+    contentHeaderEl.textContent = question;
+    bodyImgEl.src = image;
+    bodyImgCiteEl.textContent = citation;
+    bodyTextEl.textContent = 'Source: ';
+    footerTextEl.textContent = questionText;
+
+    footerButtonsEl.innerHTML = '';
+
+    answers.forEach((answerText, index) => {
+        const btn = document.createElement('button');
+        btn.textContent = answerText;
+        btn.classList.add('answerBtn');
+
+        btn.addEventListener('click', () => {
+            handleAnswer(index, correctAnswers, infoText);
+        });
+
+        footerButtonsEl.appendChild(btn);
+    });
+
+    function handleAnswer(selectedIndex, correctAnswers, infoText) {
+        // Check if the answer was right or wrong (optional, useful if you want to track score or style text)
+        const isCorrect = correctAnswers.includes(selectedIndex);
+        if (isCorrect) {
+            score++;
+            footerTextEl.textContent = `Correct! ${infoText}`;
+        } else {
+            footerTextEl.textContent = `Incorrect. ${infoText}`;
+        }
+
+        // Replace all answer buttons with a single "Next Question" button
+        footerButtonsEl.innerHTML = '';
+        const nextBtn = document.createElement('button');
+        nextBtn.classList.add('nextBtn', 'info');
+
+        // Change button text if it's the very last question
+        nextBtn.textContent = questionQueue.length > 0 ? 'Next Question' : 'Finish & Reset';
+
+        nextBtn.addEventListener('click', () => {
+            if (questionQueue.length > 0) {
+                questionNum++;
+                displayQuestion(questionQueue.shift());
+            } else {
+                // Reset the page back to the home screen once all questions are done
+                setUpHomeScreen();
+            }
+        });
+
+        footerButtonsEl.appendChild(nextBtn);
+    }
+}
 
 //on load retrieve local storage scores
 window.addEventListener('load', function () {
     //on load set key elements to global variables
     contentHeaderEl = document.querySelector('#content-head');
     contentBodyEl = document.querySelector('#content-body');
+    bodyImgEl = document.querySelector('#body-img');
+    bodyTextEl = document.querySelector('#body-text');
+    bodyImgCiteEl = document.querySelector('#image-citation');
     contenFooterEl = document.querySelector('#content-foot');
+    footerTextEl = document.querySelector('#footer-text');
+    footerButtonsEl = document.querySelector('#footer-buttons');
     //set up the title/menu screen
-    setUpTitleScreen();
+    setUpHomeScreen();
 });
 
 var questionList = [
     {
         question: 'Question 1',
-        image: './assets/images/',
-        citation: '',
-        answers: [''],
+        image: './assets/images/image1.jpg',
+        citation: 'Store',
+        questionText: 'Question text',
+        answers: ['True', 'False'],
         correctAnswers: [0],
-        infoText: ''
+        infoText: 'This text is explanation of the answer before moving on to next question'
     },
+    {
+        question: 'Question 2',
+        image: './assets/images/image1.jpg',
+        citation: 'Store',
+        questionText: 'Question text',
+        answers: ['True', 'False'],
+        correctAnswers: [1],
+        infoText: 'This text is explanation of the answer before moving on to next question'
+    },
+
 
 ]
