@@ -57,10 +57,10 @@ function displayQuestion(questionObj) {
         btn.classList.add('answerBtn');
 
         if (index % 2 == 0) {
-            btn.classList.add('success');
+            btn.classList.add('danger');
         }
         else {
-            btn.classList.add('danger');
+            btn.classList.add('success');
         }
 
         btn.addEventListener('click', () => {
@@ -122,8 +122,8 @@ var questionList = [
         question: 'Question 1',
         image: './assets/images/bnnCropped.png',
         citation: 'Barnes and Noble',
-        questionText: 'Based only on this purchase page would you think that you own the product being bought?',
-        answers: ['Yes', 'No'],
+        questionText: 'Based only on this purchase page do you beleive the average consumer would think they own the product being bought?',
+        answers: ['Yes, they could think they are buying ownership', 'No, it is clear they would not own the product'],
         correctAnswers: [0],
         infoText: 'This digital ebook is advertised directly next to options of physical purchase which you do actually own. That combined with the "Buy Now" button makes it seem as if you would own it. However, if you note the text at the bottom your purchase is only accessible from devices and platfoms supported by Barnes and Nobel, they could remove the items or if their services for whatever reason was shut down, you would not have access to your purchase anymore. Thus, it does not constitute ownership.'
     },
@@ -131,19 +131,28 @@ var questionList = [
         question: 'Question 2',
         image: './assets/images/adobePurcahseCrop.jpg',
         citation: 'Adobe',
-        questionText: 'Based only on this purchase page would you think that you own the product being bought?',
-        answers: ['Yes', 'No'],
+        questionText: 'Based only on this purchase page do you beleive the average consumer would think they own the product being bought?',
+        answers: ['Yes, they could think they are buying ownership', 'No, it is clear they would not own the product'],
         correctAnswers: [0],
-        infoText: 'For starters, these products are actually a subscription services and payment plan, clicking the buy button would bring you to a page to sign up for a annual or monthly subscription for continued access to the product. Clearly that is not ownership nor is there absolutely any intention of ownership, yet they have chosen use the this "Buy Now" terminology on all these programs.'
+        infoText: 'The products shown here are programs actually a subscription services with a reoccuring payment to maintain access to the software. Clicking the buy button would bring you to a page to sign up for a annual or monthly subscription for continued access to the product. Clearly that is not ownership nor is there absolutely any intention of ownership, yet they have chosen use the this "Buy Now" terminology on all these programs.'
     },
     {
         question: 'Question 3',
-        image: './assets/images/steamPurchaseCrop.png',
+        image: './assets/images/steamPurchaseCrop.jpg',
         citation: 'Steam',
-        questionText: 'Based only on this purchase page would you think that you own the products being bought?',
-        answers: ['Yes', 'No'],
+        questionText: 'Based only on this purchase page do you beleive the average consumer would think they own the products being bought?',
+        answers: ['Yes, they could think they are buying ownership', 'No, it is clear they would not own the product'],
         correctAnswers: [1],
-        infoText: 'This is a great example of a purchase with clear transparency with the consumer. A disclaimer is provided beneath the purchase button, notifying the consumer that they only licesnse products bought from them. There is an argument that could be made that the average consumer may not be aware of exactly what licensing means, but this is a big step in the right direction.'
+        infoText: 'This is a great example of a purchase with clear transparency with the consumer. A disclaimer is provided beneath the purchase button in the bottom right, notifying the consumer that they only licesnse products bought from them. There is an argument that could be made that the average consumer may not be aware of exactly what licensing means, but this is a big step in the right direction.'
+    },
+    {
+        question: 'Question 4',
+        image: './assets/images/iTunesPurchase.png',
+        citation: 'Apple',
+        questionText: 'Based only on this purchase page do you beleive the average consumer would think they own the products being bought?',
+        answers: ['Yes, they could think they are buying ownership', 'No, it is clear they would not own the product'],
+        correctAnswers: [0],
+        infoText: 'This product is very unclear and vague regarding ownership. The only thing that is provided is the price, which you would tap to make the purchase. However, when no other context or infomration is given even when there is no direct "Buy Now" verbage, the prexisting assumption would be that you own things you purchase.'
     },
 
 
