@@ -56,6 +56,13 @@ function displayQuestion(questionObj) {
         btn.textContent = answerText;
         btn.classList.add('answerBtn');
 
+        if (index % 2 == 0) {
+            btn.classList.add('success');
+        }
+        else {
+            btn.classList.add('danger');
+        }
+
         btn.addEventListener('click', () => {
             handleAnswer(index, correctAnswers, infoText);
         });
@@ -113,7 +120,7 @@ window.addEventListener('load', function () {
 var questionList = [
     {
         question: 'Question 1',
-        image: './assets/bnnCropped.png',
+        image: './assets/images/bnnCropped.png',
         citation: 'Barnes and Noble',
         questionText: 'Based only on this purchase page would you think that you own the product being bought?',
         answers: ['Yes', 'No'],
@@ -122,7 +129,7 @@ var questionList = [
     },
     {
         question: 'Question 2',
-        image: './assets/adobePurcahseCrop.jpg',
+        image: './assets/images/adobePurcahseCrop.jpg',
         citation: 'Adobe',
         questionText: 'Based only on this purchase page would you think that you own the product being bought?',
         answers: ['Yes', 'No'],
@@ -131,7 +138,7 @@ var questionList = [
     },
     {
         question: 'Question 3',
-        image: './assets/steamPurchaseCrop.png',
+        image: './assets/images/steamPurchaseCrop.png',
         citation: 'Steam',
         questionText: 'Based only on this purchase page would you think that you own the products being bought?',
         answers: ['Yes', 'No'],
